@@ -30,7 +30,7 @@ window.I18N_ZH = {
 
   status: "進行中",
   p1_meta: "碩士論文",
-  p1_title: "兒童 X 光影像之腕部骨折偵測與定位：輸入縮放效應分析與輕量化 YOLO-Mamba 架構",
+  p1_title: "兒童X光影像之腕部骨折偵測：於輕量化模型中保留精細細節",
   p1_lead: "輕量化偵測模型，在兒童腕部 X 光影像中找出並框選骨折；兒童的生長板外觀常與骨折線相似。",
   p1_f1: "YOLO26-Mamba",
   p1_f2: "資料集處理",
@@ -60,7 +60,7 @@ window.I18N_ZH = {
   p1_b3: "在 GRAZPEDWRI-DX（6,091 位病患）上以病患為單位切分訓練／驗證／測試集，避免資料洩漏。",
   p1_h_judge: "評估方式",
   p1_judge: "Precision、recall、F1、mAP、AUROC、FLOPs 與參數量，並評估校準度、決策曲線分析與 Grad-CAM。",
-  p1_caption: "YOLO26 基準結果：訓練 50 個 epoch，輸入尺寸 640 px，以病患為單位切分。",
+  p1_caption: "YOLO26 基準結果（驗證集）：輸入尺寸 640 px，訓練 50 個 epoch，單一隨機種子，以病患為單位切分。",
   p1_size: "模型大小",
   p1_credit: "資料來源：GRAZPEDWRI-DX，Nagy et al., <i>Scientific Data</i> 9, 222 (2022)，CC BY 4.0。",
 
