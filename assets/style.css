@@ -78,11 +78,13 @@ li::marker { color: var(--ink); }
 }
 .topbar nav a + a, .topbar .lang-toggle { border-left: 1px solid #dcdcdc; }
 .topbar nav a:hover, .topbar .lang-toggle:hover { color: #bd03f7; }
+.topbar nav a.ext::after { content: "\2197"; font-size: .8em; margin-left: 4px; }
 .toggles { display: flex; align-items: center; }
 @media (max-width: 760px) {
   .brand { font-size: 1.1rem; }
-  .topbar nav { order: 3; width: 100%; margin-left: 0; overflow-x: auto; }
-  .topbar nav a { padding: 2px 12px; white-space: nowrap; }
+  .topbar nav { order: 3; width: 100%; margin-left: 0; flex-wrap: wrap; row-gap: 6px; }
+  .topbar nav a { padding: 2px 10px; white-space: nowrap; }
+  .topbar nav a.ext { border-left: 0; padding-left: 0; flex-basis: 100%; }
   .topbar nav a:first-child { padding-left: 0; }
   .toggles { margin-left: auto; }
   .topbar .lang-toggle { border-left: 0; padding-right: 0; }

@@ -105,6 +105,7 @@ window.I18N_ZH = {
   ed1_when: "2026 – 至今",
   ed1_title: "人工智慧應用與管理碩士學位學程",
   ed1_where: "國立臺北大學・NVIDIA INTENSE 專班",
+  ed1_adv: "指導教授：楊庫巴 博士（SHAIL Lab）",
   e1_when: "2023 – 2024",
   e1_title: "現場工程師",
   e1_where: "Hai Nam Medical Service Trading Company（越南）",
