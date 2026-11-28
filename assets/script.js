@@ -217,3 +217,39 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
   targets.forEach(function (el) { io.observe(el); });
 })();
+
+// ---------- Top menu: arrow opens the list of parts ----------
+(function () {
+  var dds = Array.prototype.slice.call(document.querySelectorAll('.dd'));
+  if (!dds.length) return;
+  function closeAll(except) {
+    dds.forEach(function (d) {
+      if (d === except) return;
+      d.classList.remove('open');
+      d.querySelector('.dd__btn').setAttribute('aria-expanded', 'false');
+    });
+  }
+  dds.forEach(function (d) {
+    var btn = d.querySelector('.dd__btn');
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !d.classList.contains('open');
+      closeAll(d);
+      d.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    d.querySelectorAll('.dd__menu a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        closeAll();
+        a.blur();
+        var sg = a.getAttribute('data-sg');
+        if (sg) {
+          var b = document.getElementById(sg);
+          if (b && !b.classList.contains('is-pinned')) b.click();
+        }
+      });
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.dd')) closeAll(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
+})();
