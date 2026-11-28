@@ -30,7 +30,7 @@ window.I18N_ZH = {
 
   status: "進行中",
   p1_meta: "碩士論文",
-  p1_title: "兒童腕部骨折偵測",
+  p1_title: "兒童X光影像之腕部骨折偵測：於輕量化模型中保留精細細節",
   p1_lead: "輕量化偵測模型，在兒童腕部 X 光影像中找出並框選骨折；兒童的生長板外觀常與骨折線相似。",
   p1_f1: "YOLO26-Mamba",
   p1_f2: "資料集處理",
@@ -121,7 +121,7 @@ window.I18N_ZH = {
   hon3: "畢業 GPA 前五名獎學金（生醫工程），胡志明市師範技術大學",
   hon4: "學業優秀獎學金，胡志明市師範技術大學",
   btn_cv: "下載履歷",
-  dd_thesis: "碩士論文",
+  dd_thesis: "兒童腕部骨折偵測",
   dd_robot: "送藥機器人",
   dd_hainam: "Hai Nam（現場工程師）",
   dd_everbot: "Everbot",
