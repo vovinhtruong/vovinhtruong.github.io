@@ -123,7 +123,6 @@ window.I18N_ZH = {
   btn_cv: "下載履歷",
   dd_thesis: "兒童腕部骨折偵測",
   dd_robot: "送藥機器人",
-  dd_chinese: "中文學習（TOCFL）",
   dd_hainam: "Hai Nam（現場工程師）",
   dd_everbot: "Everbot",
   dd_nippon: "台灣日通",
